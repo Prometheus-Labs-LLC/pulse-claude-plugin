@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pulse": {
+      "type": "http",
+      "url": "https://pulse.prometheus.llc/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.pulse_key}"
+      }
+    }
+  }
+}

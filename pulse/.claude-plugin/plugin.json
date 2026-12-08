@@ -1,0 +1,14 @@
+{
+  "name": "pulse",
+  "displayName": "Prometheus Pulse",
+  "description": "Connect Claude Code to Prometheus Pulse and check for fixes waiting for your AI.",
+  "userConfig": {
+    "pulse_key": {
+      "type": "string",
+      "title": "Pulse account key",
+      "description": "Find it in Pulse under Settings > AI connection.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

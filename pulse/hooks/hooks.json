@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:pulse:pulse",
+            "tool": "check_waiting",
+            "input": {
+              "format": "claude_code_hook"
+            },
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "prometheus-pulse",
+  "owner": {
+    "name": "Prometheus Labs"
+  },
+  "plugins": [
+    {
+      "name": "pulse",
+      "source": "./pulse"
+    }
+  ]
+}
